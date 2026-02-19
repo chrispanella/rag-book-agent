@@ -58,7 +58,7 @@ Change the `query` variable at the bottom of `main.py` to ask your own questions
 ```
 ai-agent/
 ├── main.py            # RAG pipeline (load → split → embed → store → query)
-├── Shakespear.txt     # Source text (not committed — add your own)
+├── Shakespear.txt     # Source text (committed for learning purposes — you can add your own)
 ├── pyproject.toml     # Project metadata & dependencies
 ├── uv.lock            # Locked dependency versions
 └── .env               # API keys (gitignored)
